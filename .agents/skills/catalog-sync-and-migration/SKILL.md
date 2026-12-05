@@ -1,8 +1,6 @@
 ---
 name: catalog-sync-and-migration
-description: >-
-  Use this skill when auditing `products.json`, updating `update.js`, or
-  migrating legacy ImgBB (`i.ibb.co`) image URLs to Yandex Object Storage.
+description: Checklist for auditing products.json, updating update.js, or migrating legacy ImgBB image URLs to Yandex Object Storage.
 ---
 
 # Catalog Sync & ImgBB Migration (`lana-dana-jewelry-catalog`)
